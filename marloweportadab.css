@@ -1,0 +1,66 @@
+:root{
+  --backd-1: #ededed;
+  --backd-2: #efefef;
+  --backd-3: #ebebeb;
+  --bordd-1: #d7d5d5;
+  --bordd-2: #ccc;
+  --bordd-3: #bbb;
+  --txtd-0: #aaa;
+  --txtd-1: #444;
+  --txtd-2: #555;
+  --txtd-3: #777;
+  --backn-2: #191919;
+  --backn-1: #151515;
+  --backn-3: #101010;
+  --bordn-0: #191919;
+  --bordn-1: #2c2c2c;
+  --bordn-2: #222;
+  --bordn-3: #333;
+  --txtn-1: #ccc;
+  --txtn-2: #aaa;
+  --txtn-3: #888;
+  --g3: #6F628A;
+  
+}
+
+@font-face {font-family: 'Berkahi Blackletter';src:url('https://dl.dropbox.com/scl/fi/6xyuu452vv0ty8eun5hxr/Berkahi-Blackletter.ttf?rlkey=4ocsved1qj83jmy0e9wxoohe1&st=x89wlzl6&dl=0');}
+
+.lol-p-bx {width: 700px; height: 910px; margin: auto; position: relative; background: url(https://i.imgur.com/ym8h1qy.jpg); background-size: 100%; overflow: hidden; transition: all ease-in-out 0.7s; outline: 1px solid var(--g3); outline-offset: 5px;}
+
+.lol-p-bx:hover {transition: all ease-in-out 0.7s}
+
+.lol-back {width: 700px; height: 390px; margin: 0px 0px 0px 0px; background: rgb(0, 0, 0, .5); position: absolute; background: linear-gradient(to top, rgb(0, 0, 0, .5) 20%, var(--g3) 180%); }
+
+.lol-img {width: 230px; height: 300px; margin: 40px 0px 0px 60px; background: url(https://i.imgur.com/coY170Q.jpg); background-size: 130%; border-radius: 100%; position: absolute; filter: brightness(70%); border-right: 0px solid #fff; outline: 2px solid #fff; outline-offset: 5px; transition: all ease-in-out 0.8s}
+
+.lol-p-bx:hover .lol-name {transition: all ease-in-out 0.8s; margin: -340px 0px 0px 320px}
+
+.lol-name {width: 400px; height: auto; margin: 90px 0px 0px 320px; position: absolute; font-family: berkahi blackletter; color: #aaa; font-size: 70px; line-height: 100%; transition: all ease-in-out 0.8s;}
+
+.lol-name span {color: transparent; -webkit-text-stroke: 1px var(--g3); transition: all ease-in-out 0.8s}
+
+.lol-datos {width: 680px; height: auto; padding: 20px; margin: 830px 0px 0px 0px; position: absolute; display: flex; flex-wrap: wrap; background: rgb(0, 0, 0, .5)}
+
+.lol-b-ic {width: 20px; height: 20px; margin: auto; font-size: 20px; background: #111; border-radius: 100%; text-align: center; padding: 10px; outline: 2px solid var(--g3)}
+
+.lol-b-ic a {text-decoration: none; color: #aaa!important}
+
+.lol-line {width: 700px; height: 1px; margin: 870px 0px 0px 0px; background: var(--g3); position: absolute}
+
+.lol-info {width: 240px; height: 300px; margin: -350px 0px 0px 320px; position: absolute; transition: all ease-in-out 0.8s; padding: 20px; background: rgb(0, 0, 0, .5);}
+
+.info-lol {width: auto; height: auto; padding: 10px; font-family: lora; color: #ccc; font-size: 10px; text-transform: uppercase; font-weight: 500;; margin-top: 20px}
+
+.info-lol span {background: var(--g3); padding: 3px; font-family: contrail one; font-size: 12px; color: #eee}
+
+.lol-p-bx:hover .lol-info {transition: all ease-in-out 0.8s; margin: 0px 0px 0px 320px}
+
+.lol-m {width: 80px; height: 80px; margin: 600px 0px 0px 290px; position: absolute; background: url(https://img.icons8.com/?size=80&id=2YS3dNsh8Pbi&format=png&color=aaaaaa);}
+
+.lol-music {width: 600px; height: auto; margin: 680px 0px 0px 70px; padding: 10px; line-height: 130%; display: flex; flex-wrap: wrap}
+
+.lol-song {font-family: lora; font-size: 10px; color: #aaa; text-transform: uppercase; padding: 10px}
+
+.lol-song span {font-family: contrail one; font-size: 12px; padding: 2px; color: var(--g3)}
+
+.lol-song i {font-size: 13px; padding: 5px; width: 14px; height: 14px; background: var(--g3); border-radius: 100%; color: #eee; text-align: center}

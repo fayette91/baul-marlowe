@@ -1,0 +1,16 @@
+:root{
+  --g3: #6F628A;
+}
+
+@font-face {font-family: 'Berkahi Blackletter';src:url('https://dl.dropbox.com/scl/fi/6xyuu452vv0ty8eun5hxr/Berkahi-Blackletter.ttf?rlkey=4ocsved1qj83jmy0e9wxoohe1&st=x89wlzl6&dl=0');}
+
+.marco-goth-bx {width: 500px; height: 590px; margin: auto; background: #111; border-bottom: 50px solid var(--g3); border-radius: 200px 200px 0px 0px; position: relative; overflow: hidden; outline: 1px solid var(--g3); outline-offset: 5px}
+
+.marco-img {width: auto; height: auto; margin: 100px 0px 0px 120px; position: absolute}
+
+.marco-goth {width: 300px; height: 400px; margin: 70px 0px 0px 85px; position: absolute;}
+
+.marco-txt {width: auto; height: auto; position: absolute; margin: 500px 0px 0px 140px;font-family: berkahi blackletter; color: #aaa; font-size: 50px}
+
+
+

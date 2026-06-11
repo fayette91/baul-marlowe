@@ -1,0 +1,44 @@
+:root{
+  --backd-1: #ededed;
+  --backd-2: #efefef;
+  --backd-3: #ebebeb;
+  --bordd-1: #d7d5d5;
+  --bordd-2: #ccc;
+  --bordd-3: #bbb;
+  --txtd-0: #aaa;
+  --txtd-1: #444;
+  --txtd-2: #555;
+  --txtd-3: #777;
+  --backn-2: #191919;
+  --backn-1: #151515;
+  --backn-3: #101010;
+  --bordn-0: #191919;
+  --bordn-1: #2c2c2c;
+  --bordn-2: #222;
+  --bordn-3: #333;
+  --txtn-1: #ccc;
+  --txtn-2: #aaa;
+  --txtn-3: #888;
+  --g3: #6F628A;
+  
+}
+
+@font-face {font-family: 'Berkahi Blackletter';src:url('https://dl.dropbox.com/scl/fi/6xyuu452vv0ty8eun5hxr/Berkahi-Blackletter.ttf?rlkey=4ocsved1qj83jmy0e9wxoohe1&st=x89wlzl6&dl=0');}
+
+.marlo-post {width: 500px; height: auto; margin: auto; border: 12px solid var(--bordd-1); outline: 1px solid var(--g3); outline-offset: -12px; background: url(https://i.imgur.com/NmNxcgL.jpg); background-size: 100%; background-attachment: fixed; overflow: hidden}
+
+.marlo-p-tit {width: auto; height: auto; margin: auto; padding: 40px; font-family: contrail one; font-weight: bold; text-transform: uppercase; color: var(--g3); text-align: left; font-size: 30px; line-height: 100%; background: rgb(0, 0, 0, .5)}
+
+.marlo-p-tit span {color: #ddd}
+
+.marlo-p-txt {width: auto; height: auto; margin: auto; padding: 40px; background: var(--backd-3); font-family: lora; font-size: 13px; line-height: 150%; color: #222; text-align: justify; border-top: 2px solid var(--g3); border-bottom: 2px solid var(--g3)}
+
+.marlo-p-txt b {color: var(--g3)}
+
+.marlo-p-dats {width: auto; height: auto; margin: auto; padding: 20px; background: rgb(0, 0, 0, .5); text-align: center; font-family: contrail one; font-size: 10px; text-transform: uppercase; color: #ddd}
+
+.marlo-p-dats span {padding: 5px; margin: 5px; border-bottom: 2px solid var(--g3); outline-offset: 2px}
+
+body.night .marlo-post {border: 12px solid var(--bordn-3)}
+
+body.night .marlo-p-txt {background: var(--backn-3); color: #bbb}

@@ -1,0 +1,46 @@
+:root{
+  --backd-1: #ededed;
+  --backd-2: #efefef;
+  --backd-3: #ebebeb;
+  --bordd-1: #d7d5d5;
+  --bordd-2: #ccc;
+  --bordd-3: #bbb;
+  --txtd-0: #aaa;
+  --txtd-1: #444;
+  --txtd-2: #555;
+  --txtd-3: #777;
+  --backn-2: #191919;
+  --backn-1: #151515;
+  --backn-3: #101010;
+  --bordn-0: #191919;
+  --bordn-1: #2c2c2c;
+  --bordn-2: #222;
+  --bordn-3: #333;
+  --txtn-1: #ccc;
+  --txtn-2: #aaa;
+  --txtn-3: #888;
+  --g3: #6F628A;
+  
+}
+
+@font-face {font-family: 'Berkahi Blackletter';src:url('https://dl.dropbox.com/scl/fi/6xyuu452vv0ty8eun5hxr/Berkahi-Blackletter.ttf?rlkey=4ocsved1qj83jmy0e9wxoohe1&st=x89wlzl6&dl=0');}
+
+.mar-p {width: 510px; height: auto; margin: auto; position: relative; background: url(https://i.imgur.com/y8pR5Jz.jpg); padding: 15px; outline: 1px solid var(--bordd-2); outline-offset: 2px; transition: all ease-in-out 0.7s; background-attachment: fixed; background-size: 100%}
+
+.mar-p-bx {width: 510px; height: auto; margin: auto; background: var(--backd-3); outline: 1px solid var(--g3); font-family: lora; font-size: 13px; color: var(--txtd-1); line-height: 160%; text-align: justify; outline-offset: 2px; font-weight: 400}
+
+.mar-p-tit {width: auto; height: auto; margin: auto; font-family: berkahi blackletter; font-size: 50px; color: var(--g3); text-align: center; padding: 30px; border-bottom: 1px solid var(--g3); border-image: linear-gradient(to left,transparent 0%, var(--g3) 100%) 1; line-height: 90%;}
+
+.mar-p-txt {width: auto; height: auto; margin: auto; padding: 50px}
+
+.mar-p-txt b {color: var(--g3)}
+
+.mar-p-txt span {font-family: berkahi blackletter; font-size: 30px; color: var(--g3)}
+
+.mar-p-dats {width: auto; height: auto; margin: auto; text-align: right; font-family: berkahi blackletter; font-size: 12px; text-transform: lowercase; letter-spacing: 1px; padding: 10px; color: #eee; border-top: 1px solid var(--g3); border-image: linear-gradient(to left,transparent 0%, var(--g3) 100%) 1}
+
+.mar-p-dats span {background: var(--g3); padding: 5px; border-radius: 10px 0px 10px 0px; margin: 2px}
+
+body.night .mar-p {background: url(https://i.imgur.com/QzXTbKJ.jpg); outline: 1px solid var(--bordn-2); background-attachment: fixed; background-size: 100%}
+
+body.night .mar-p-bx {background: var(--backn-3); color: var(--txtn-1)}
