@@ -25,7 +25,7 @@
 
 @font-face {font-family: 'Berkahi Blackletter';src:url('https://dl.dropbox.com/scl/fi/6xyuu452vv0ty8eun5hxr/Berkahi-Blackletter.ttf?rlkey=4ocsved1qj83jmy0e9wxoohe1&st=x89wlzl6&dl=0');}
 
-.marlo-post {width: 500px; height: auto; margin: auto; border: 12px solid var(--bordd-1); outline: 1px solid var(--g3); outline-offset: -12px; background: url(https://i.imgur.com/NmNxcgL.jpg); background-size: 100%; background-attachment: fixed; overflow: hidden}
+.marlo-post {width: 500px; height: auto; margin: auto; border: 12px solid var(--bordd-1); outline: 1px solid var(--g3); outline-offset: -12px; background: url(https://i.imgur.com/NmNxcgL.jpg); background-size: 100%; overflow: hidden}
 
 .marlo-p-tit {width: auto; height: auto; margin: auto; padding: 40px; font-family: contrail one; font-weight: bold; text-transform: uppercase; color: var(--g3); text-align: left; font-size: 30px; line-height: 100%; background: rgb(0, 0, 0, .5)}
 
